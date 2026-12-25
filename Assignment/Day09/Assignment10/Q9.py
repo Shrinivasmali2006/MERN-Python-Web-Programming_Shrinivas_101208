@@ -8,3 +8,4 @@ print("Subject-wise Marks:")
 
 for subject, marks in subjects.items():
     print(subject, ":", marks)
+
